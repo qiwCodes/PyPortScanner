@@ -1,6 +1,6 @@
-# PyportScanner
+# PyPortScanner
 
-A lightweight TCP port scanner written in Python using the build-in socket library.
+A lightweight TCP port scanner written in Python using the built-in socket library.
 
 
 ## Features
@@ -46,11 +46,11 @@ This project was developed to practice:
 
 ## Limitations
 
-- Support IPv4 and TCP only.
+- Supports IPv4 and TCP only.
 - Uses sequential scanning
-- Does not perform service or valnerability detection.
+- Does not perform service or vulnerability detection.
 - Unsuccessful connections do not necessarily indicate closed ports.
 
 ## Disclaimer
 
-This tool os  intended for educational purposes and authorized security testing only. Scan only systems that you own or have explicit permission to test.
+This tool is  intended for educational purposes and authorized security testing only. Scan only systems that you own or have explicit permission to test.
